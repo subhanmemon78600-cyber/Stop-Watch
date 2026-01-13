@@ -1,0 +1,56 @@
+body {
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+.stopwatch-card {
+  width: 100%;
+  max-width: 380px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.stopwatch-card:hover {
+  transform: translateY(-5px);
+}
+
+.time-display {
+  font-size: 2.2rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* Light Mode */
+.light-mode {
+  background: #f5f7fa;
+  color: #000;
+}
+
+.light-mode .stopwatch-card {
+  background: #fff;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background: #121212;
+  color: #fff;
+}
+
+.dark-mode .stopwatch-card {
+  background: #1f1f1f;
+}
+
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .time-display {
+    font-size: 1.8rem;
+  }
+}
